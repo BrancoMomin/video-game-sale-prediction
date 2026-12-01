@@ -1,0 +1,4 @@
+model_name,mean_cv_rmse
+LinearRegression,1.293603227948785
+XGBRegressor,1.3181799990983964
+RandomForestRegressor,1.4153819008382604
